@@ -1,0 +1,23 @@
+# Node / Frontend
+node_modules/
+build/
+dist/
+coverage/
+
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# OS / Logs
+.DS_Store
+*.log

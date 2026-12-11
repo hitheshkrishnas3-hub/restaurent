@@ -1,0 +1,6 @@
+{
+  "name": "FruitRestaurant by PJJ",
+  "description": "A warm-minimalist, ultra-premium artisan cafe website featuring a smoothly animated menu, interactive table reservation system, and real-time seating selector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

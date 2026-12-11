@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-sand-50: #FAF9F6;  /* Soft alabaster */
+  --color-sand-100: #F5F2EB; /* Warm plaster */
+  --color-sand-200: #EAE3D2; /* Warm tea / oatmeal */
+  --color-sand-300: #DDD2BA; /* Warm sand */
+  --color-sand-400: #C2AF8F; /* Antique linen */
+  --color-sand-500: #A09070; /* Mid warm tan */
+  --color-sand-800: #2C2620; /* Deep cocoa / charcoal */
+  --color-sand-900: #211C17; /* Near black warm */
+  --color-sand-950: #1B1713; /* Warm obsidian */
+  
+  --color-coffee-50: #FDF9F4;
+  --color-coffee-100: #FAF0E4;
+  --color-coffee-200: #EFDECE;
+  --color-coffee-400: #A08870; /* Medium roast */
+  --color-coffee-500: #8E7A63; /* Roasted coffee */
+  --color-coffee-700: #625041;
+  --color-coffee-800: #4B3E32;
+  --color-coffee-900: #352B22;
+  --color-coffee-950: #231E18; /* Espresso black */
+
+  --color-sage-50: #F4F6F4;
+  --color-sage-100: #E9ECE9;
+  --color-sage-500: #738275; /* Warm olive / sage */
+  --color-sage-700: #4F5E52;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-sand-50);
+    color: var(--color-sand-800);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom high-end scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-sand-100);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-sand-300);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-coffee-500);
+  }
+}
+
+/* Custom smooth transitions */
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px var(--color-sand-800);
+  color: transparent;
+}
+
+/* Modal fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out both;
+}
